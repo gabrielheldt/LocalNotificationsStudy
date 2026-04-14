@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LocalNotificationsStudy</string>
+    <string name="notify_permission_required">Permissao POST_NOTIFICATIONS necessaria no Android 13+.</string>
+</resources>

@@ -2,6 +2,7 @@ package com.example.localnotificationsstudy.notifications;
 
 import androidx.core.app.NotificationCompat;
 
+import com.example.localnotificationsstudy.R;
 import com.example.localnotificationsstudy.model.NotificationScenario;
 
 public class NotificationFactory {
@@ -12,18 +13,22 @@ public class NotificationFactory {
     }
 
     public NotificationCompat.Builder build(NotificationScenario scenario) {
-        return NotificationRecipes.build(context, scenario);
+        return withAppColor(NotificationRecipes.build(context, scenario));
     }
 
     public NotificationCompat.Builder progress(NotificationScenario scenario, int progress, boolean indeterminate, boolean finished) {
-        return NotificationRecipes.progress(context, scenario, progress, indeterminate, finished);
+        return withAppColor(NotificationRecipes.progress(context, scenario, progress, indeterminate, finished));
     }
 
     public NotificationCompat.Builder groupedChild(NotificationScenario scenario, int index) {
-        return NotificationRecipes.groupedChild(context, scenario, index);
+        return withAppColor(NotificationRecipes.groupedChild(context, scenario, index));
     }
 
     public NotificationCompat.Builder groupedSummary(NotificationScenario scenario) {
-        return NotificationRecipes.groupedSummary(context, scenario);
+        return withAppColor(NotificationRecipes.groupedSummary(context, scenario));
+    }
+
+    private NotificationCompat.Builder withAppColor(NotificationCompat.Builder builder) {
+        return builder.setColor(context.getColor(R.color.notification_color));
     }
 }

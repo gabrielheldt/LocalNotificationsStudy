@@ -6,8 +6,10 @@
     <color name="surface_alt">#FFEFF3F8</color>
     <color name="text_primary">#FF17202A</color>
     <color name="text_secondary">#FF4E5B66</color>
-    <color name="accent">#FF006C67</color>
-    <color name="accent_dark">#FF004F4B</color>
+    <color name="accent">#FF2F80ED</color>
+    <color name="accent_dark">#FF1B6FD6</color>
+    <color name="status_bar">#FFF9FBFD</color>
+    <color name="notification_color">#FF2F80ED</color>
     <color name="warning">#FF8A5200</color>
     <color name="line">#FFD5DEE8</color>
 </resources>

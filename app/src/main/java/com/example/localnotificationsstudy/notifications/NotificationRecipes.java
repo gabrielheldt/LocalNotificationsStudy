@@ -82,7 +82,7 @@ public final class NotificationRecipes {
             case DND_BYPASS_NOTE:
                 return dndStudy(context, scenario);
             case LARGE_ICON_SMALL:
-                return largeIcon(context, scenario, 32, Color.rgb(0, 108, 103), "32");
+                return largeIcon(context, scenario, 32, Color.rgb(47, 128, 237), "32");
             case LARGE_ICON_MEDIUM:
                 return largeIcon(context, scenario, 64, Color.rgb(73, 90, 180), "64");
             case LARGE_ICON_LARGE:
@@ -574,7 +574,7 @@ public final class NotificationRecipes {
         Bitmap bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888);
         Canvas canvas = new Canvas(bitmap);
         Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG);
-        paint.setColor(Color.rgb(0, 108, 103));
+        paint.setColor(Color.rgb(47, 128, 237));
         canvas.drawRect(0, 0, width, height, paint);
         paint.setColor(Color.rgb(239, 243, 248));
         canvas.drawRect(0, 250, width, height, paint);
